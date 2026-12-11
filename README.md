@@ -21,14 +21,6 @@ ORB-SLAM3 running on the generated RGB-D stream. (Visualization may take a few s
   <img src="results/visual_slam_1.gif" width="500" alt="ORB-SLAM3"/>
 </p>
 
----
-
-### 3. Estimated vs Ground Truth Trajectory
-
-<p align="center">
-  <img src="results/trajectory_comparison.png" width="400" alt="Trajectory Comparison"/>
-</p>
-
 ## Architecture
 <p align="center">
   <img src="results/architecture.png" width="400" alt="Architecture"/>
